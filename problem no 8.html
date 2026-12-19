@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAVOURITE WEBSITES</title>
+  <style>  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+
+    body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    }
+
+    /* HEADING */
+
+    h1 {
+    color: white;
+    font-size: 50px;
+    margin-bottom: 50px;
+    letter-spacing: 3px;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+
+    /* CONTAINER */
+
+    body {
+    text-align: center;
+    }
+
+    /* CARDS */
+
+    div {
+    display: inline-block;
+    margin: 20px;
+    padding: 25px;
+    width: 200px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 25px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    transition: all 0.4s ease;
+    }
+
+    /* HOVER EFFECT */
+
+    div:hover {
+    transform: translateY(-12px) scale(1.05);
+    box-shadow: 0 12px 35px rgba(0,0,0,0.5);
+    background: rgba(255,255,255,0.18);
+    }
+
+    /* IMAGES */
+
+    img {
+    width: 120px;
+    transition: transform 0.4s ease;
+    }
+
+    div:hover img {
+    transform: rotate(5deg) scale(1.1);
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width: 768px) {
+
+    h1 {
+    font-size: 35px;
+    }
+
+    div {
+    width: 160px;
+    padding: 20px;
+    margin: 15px;
+    }
+
+    img {
+    width: 90px;
+    }
+    }
+    </style>
+</head>
+
+<body>
+    <h1>FAVOURITE WEBSITES</h1>
+    <div>
+        <a href="https://instagram.com" target="_blank"><img
+                src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram Logo"
+                width="120">
+        </a>
+    </div>
+    <div>
+        <a href="https://www.facebook.com" target="_blank"><img
+                src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg"
+                alt="Facebook Logo" width="120">
+        </a>
+    </div>
+    <div>
+        <a href="https://www.google.com" target="_blank"><img
+                src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google "
+                width="120">
+        </a>
+    </div>
+    <div>
+        <a href="https://www.linkedin.com" target="_blank"><img
+                src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" alt="LinkedIn Logo"
+                width="120">
+        </a>
+    </div>
+    <div>
+        <a href="https://www.reddit.com" target="_blank"><img
+                src="https://cdn-icons-png.flaticon.com/512/2111/2111589.png" alt="Reddit Icon" width="120">
+        </a>
+    </div>
+</body>
+
+</html>

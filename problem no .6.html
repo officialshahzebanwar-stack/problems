@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DARAZ - THE GROCERY APP</title>
+    <style>
+        /* Google Font */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #fff7f0;
+            color: #333;
+        }
+
+        /* HEADER */
+
+        header {
+            background: #ff6a00;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 60px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        header div:first-child {
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 17px;
+            transition: 0.3s;
+        }
+
+        header a:hover {
+            color: #ffe0c2;
+        }
+
+        /* MAIN SECTION */
+
+        main {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(to right, #ff6a00, #ff9f43);
+            color: white;
+        }
+
+        main div {
+            font-size: 50px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-transform: capitalize;
+        }
+
+        main p {
+            max-width: 700px;
+            font-size: 18px;
+            line-height: 1.8;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 20px;
+            border-radius: 12px;
+            backdrop-filter: blur(5px);
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #e65c00;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            font-size: 15px;
+            letter-spacing: 1px;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+                padding: 20px;
+            }
+
+            header a {
+                margin: 0 10px;
+            }
+
+            main div {
+                font-size: 35px;
+            }
+
+            main p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div>DARAZ</div>
+        <div>
+            <a href="/home">home</a>
+            <a href="/about">about</a>
+            <a href="/contact">contact</a>
+        </div>
+    </header>
+    <main>
+        <div>order grocery any time</div>
+        <p>Pakistan's Best Online Shopping Store with 15+ Million Products at Resounding Discounts in Karachi, Lahore,
+            Islamabad All Across Pakistan with Cash on ...</p>
+    </main>
+    <footer>every thing is copy right all rights are reserved</footer>
+</body>
+
+</html>

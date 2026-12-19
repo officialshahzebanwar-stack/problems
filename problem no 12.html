@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOP SCORERS OF PSL 2026</title>
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Poppins', sans-serif;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
+        padding: 40px;
+    }
+
+    .top-scorers {
+        width: 90%;
+        max-width: 900px;
+        border-collapse: collapse;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+        color: white;
+    }
+
+    .top-scorers thead {
+        background: linear-gradient(to right, #ff512f, #dd2476);
+    }
+
+    .top-scorers th {
+        padding: 20px;
+        font-size: 18px;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+    }
+
+    .top-scorers td {
+        padding: 18px;
+        text-align: center;
+        font-size: 16px;
+        border-bottom: 1px solid rgba(255,255,255,0.15);
+        transition: 0.3s;
+    }
+
+    .top-scorers tbody tr {
+        transition: 0.3s;
+    }
+
+    .top-scorers tbody tr:hover {
+        background: rgba(255,255,255,0.12);
+        transform: scale(1.01);
+    }
+
+    .top-scorers tbody tr:nth-child(even) {
+        background: rgba(255,255,255,0.05);
+    }
+
+    .top-scorers tbody tr:last-child td {
+        border-bottom: none;
+    }
+
+    @media(max-width: 768px) {
+
+        .top-scorers {
+            width: 100%;
+        }
+
+        .top-scorers th,
+        .top-scorers td {
+            padding: 12px;
+            font-size: 14px;
+        }
+    }
+</style>
+</head>
+<body>
+    <table class="top-scorers">
+        <thead>
+            <tr>
+                <th>Player Name</th>
+                <th>Team</th>
+                <th>Runs</th>
+                <th>Matches</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>kusal mandis</td>
+                <td>peshawar</td>
+                <td>612</td>
+                <td>14</td>
+            </tr>
+            <tr>
+                <td>baber azam</td>
+                <td>peshawar</td>
+                <td>590</td>
+                <td>14</td>
+            </tr>
+             <tr>
+                <td>hassan nawaz</td>
+                <td>quetta</td>
+                <td>530</td>
+                <td>11</td>
+            </tr>
+             <tr>
+                <td>sameer minhas</td>
+                <td>islamabad</td>
+                <td>487</td>
+                <td>12</td>
+            </tr>
+             <tr>
+                <td>usman khan</td>
+                <td>hyderabad</td>
+                <td>424</td>
+                <td>15</td>
+            </tr>
+            <!-- Add more rows as needed -->
+        </tbody>
+    </table>
+</body>
+</html>
